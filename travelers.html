@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <title>О нас - Погнали</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="ProjectName — описание">
+    <link rel="icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicons/favicon.png">
+    <link rel="icon" type="image/svg+xml" sizes="32x32" href="img/favicons/favicon.svg">
+    <link rel="apple-touch-icon" type="image/png" href="img/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="img/favicons/site.webmanifest" crossorigin="use-credentials">
+    <link rel="preload" href="fonts/roboto-200.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="fonts/roboto-300.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="fonts/roboto-500.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="fonts/roboto-700.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="fonts/roboto-condensed-light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.min.css">
+  </head>
+  <body>
+    <div class="wrapper wrapper--travelers">
+      <header class="header header--travelers">
+        <div class="container"><a class="header__logo header__logo-light" href="index.html" aria-label="Переход на главную">
+            <picture>
+              <source type="image/svg+xml" media="(max-width: 767px)" srcset="img/svg/logo-light.svg" width="96" height="15">
+              <source type="image/svg+xml" media="(max-width: 1023px)" srcset="img/svg/logo-tablet-light.svg" width="166" height="42"><img src="img/svg/logo-desktop-light.svg" width="200" height="50" loading="lazy" alt="">
+            </picture></a><span class="header__logo header__logo-dark">
+            <picture>
+              <source type="image/svg+xml" media="(max-width: 767px)" srcset="img/svg/logo-dark.svg" width="96" height="15"><img src="img/svg/logo-tablet-dark.svg" width="166" height="42" loading="lazy" alt="Логотип компании Погнали.">
+            </picture></span>
+          <button class="toggle btn-reset" type="button" aria-label="Переключатель отображения меню" aria-pressed="false" id="toggle-travelers"></button>
+          <div class="main-nav">
+            <ul class="main-nav__list">
+              <li class="main-nav__item"><a class="main-nav__link" href="index.html"><span class="main-nav__link-hover" data-hover="О сервисе">О сервисе</span></a>
+              </li>
+              <li class="main-nav__item"><a class="main-nav__link" href="#"><span class="main-nav__link-hover" data-hover="Направления">Направления</span></a>
+              </li>
+              <li class="main-nav__item"><span class="main-nav__link is-active">Попутчики</span>
+              </li>
+            </ul>
+            <ul class="main-nav__contacts">
+              <li class="main-nav__contacts-item"><a class="main-nav__contacts-link" href="tel:+88005558628">
+                  <svg width="18" height="18" aria-hidden="true">
+                    <use xlink:href="img/sprite.svg#call"></use>
+                  </svg></a><span class="main-nav__contacts-text">8 800 555-86-28</span></li>
+              <li class="main-nav__contacts-item"><a class="main-nav__contacts-link" href="mailto:mail@htmlacademy.ru">
+                  <svg width="16" height="14" aria-hidden="true">
+                    <use xlink:href="img/sprite.svg#mail"></use>
+                  </svg></a><span class="main-nav__contacts-text">mail@htmlacademy.ru</span></li>
+            </ul>
+            <ul class="main-nav__socials socials">
+              <li class="main-nav__socials-item socials__item"><a class="main-nav__socials-link socials__link" href="#">
+                  <svg width="23" height="23" aria-hidden="true">
+                    <use xlink:href="img/sprite.svg#telegram"></use>
+                  </svg></a></li>
+              <li class="main-nav__socials-item socials__item"><a class="main-nav__socials-link socials__link" href="#">
+                  <svg width="31" height="23" aria-hidden="true">
+                    <use xlink:href="img/sprite.svg#vkontakte"></use>
+                  </svg></a></li>
+              <li class="main-nav__socials-item socials__item"><a class="main-nav__socials-link socials__link" href="#">
+                  <svg width="23" height="23" aria-hidden="true">
+                    <use xlink:href="img/sprite.svg#youtube"></use>
+                  </svg></a></li>
+            </ul>
+          </div>
+        </div>
+        <h1 class="header__heading">Попутчики</h1>
+      </header>
+      <main>
+        <section class="wrapper__filter filter">
+          <div class="container">
+            <h2 class="visually-hidden">Фильтрация</h2>
+            <div class="filter__buttons-wrapper">
+              <button class="filter__button" type="button">Фильтрация по странам:
+                <svg width="23" height="15" aria-hidden="true">
+                  <use xlink:href="img/sprite.svg#filter"></use>
+                </svg>
+              </button>
+              <ul class="filter__list">
+                <li class="filter__item">
+                  <label class="filter__item-link" for="europe">Европа</label>
+                  <input class="visually-hidden" type="checkbox" id="europe">
+                </li>
+                <li class="filter__item">
+                  <label class="filter__item-link" for="asia">Азия</label>
+                  <input class="visually-hidden" type="checkbox" id="asia">
+                </li>
+                <li class="filter__item">
+                  <label class="filter__item-link" for="america">Америка</label>
+                  <input class="visually-hidden" type="checkbox" id="america">
+                </li>
+                <li class="filter__item">
+                  <label class="filter__item-link" for="islands">Острова</label>
+                  <input class="visually-hidden" type="checkbox" id="islands">
+                </li>
+              </ul>
+              <button class="filter__show-button" type="button"><span class="filter__show-text">Показать все</span><span class="filter__show-ellipsis">
+                  <svg width="34" height="6" aria-hidden="true">
+                    <use xlink:href="img/sprite.svg#point"></use>
+                  </svg></span><span class="filter__show-wrap">
+                  <svg width="22" height="24" aria-hidden="true">
+                    <use xlink:href="img/sprite.svg#close"></use>
+                  </svg></span></button>
+            </div>
+          </div>
+          <section class="filter__countries filter-countries">
+            <h3 class="visually-hidden">Сортировка стран.</h3>
+            <div class="filter-countries__filter-wrapper">
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link filter-countries__letter-link--active" href="#">А</a></h4>
+                <ul class="filter-countries__list" id="А">
+                  <li class="filter-countries__item">Австралия</li>
+                  <li class="filter-countries__item">Австрия</li>
+                  <li class="filter-countries__item">Азербайджан</li>
+                  <li class="filter-countries__item">Албания</li>
+                  <li class="filter-countries__item">Алжир</li>
+                  <li class="filter-countries__item">Ангола</li>
+                  <li class="filter-countries__item">Андорра</li>
+                  <li class="filter-countries__item">Антигуа и Барбуда</li>
+                  <li class="filter-countries__item">Аргентина</li>
+                  <li class="filter-countries__item">Армения</li>
+                  <li class="filter-countries__item">Афганистан</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Б</a></h4>
+                <ul class="filter-countries__list" id="Б">
+                  <li class="filter-countries__item">Багамские Острова</li>
+                  <li class="filter-countries__item">Бангладеш</li>
+                  <li class="filter-countries__item">Барбадос</li>
+                  <li class="filter-countries__item">Бахрейн</li>
+                  <li class="filter-countries__item">Белоруссия</li>
+                  <li class="filter-countries__item">Белиз</li>
+                  <li class="filter-countries__item">Бельгия</li>
+                  <li class="filter-countries__item">Бенин</li>
+                  <li class="filter-countries__item">Болгария</li>
+                  <li class="filter-countries__item">Боливия</li>
+                  <li class="filter-countries__item">Босния и Герцеговина</li>
+                  <li class="filter-countries__item">Ботсвана</li>
+                  <li class="filter-countries__item">Бразилия</li>
+                  <li class="filter-countries__item">Бруней</li>
+                  <li class="filter-countries__item">Буркина-Фасо</li>
+                  <li class="filter-countries__item">Бурунди</li>
+                  <li class="filter-countries__item">Бутан</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">В</a></h4>
+                <ul class="filter-countries__list" id="В">
+                  <li class="filter-countries__item">Вануату</li>
+                  <li class="filter-countries__item">Великобритания</li>
+                  <li class="filter-countries__item">Венгрия</li>
+                  <li class="filter-countries__item">Венесуэла</li>
+                  <li class="filter-countries__item">Восточный Тимор</li>
+                  <li class="filter-countries__item">Вьетнам</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Г</a></h4>
+                <ul class="filter-countries__list" id="Г">
+                  <li class="filter-countries__item">Габон</li>
+                  <li class="filter-countries__item">Гаити</li>
+                  <li class="filter-countries__item">Гайана</li>
+                  <li class="filter-countries__item">Гамбия</li>
+                  <li class="filter-countries__item">Гана</li>
+                  <li class="filter-countries__item">Гватемала</li>
+                  <li class="filter-countries__item">Гвинея</li>
+                  <li class="filter-countries__item">Гвинея-Бисау</li>
+                  <li class="filter-countries__item">Германия</li>
+                  <li class="filter-countries__item">Гондурас</li>
+                  <li class="filter-countries__item">Гренада</li>
+                  <li class="filter-countries__item">Греция</li>
+                  <li class="filter-countries__item">Грузия</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Д</a></h4>
+                <ul class="filter-countries__list" id="Д">
+                  <li class="filter-countries__item">Дания</li>
+                  <li class="filter-countries__item">Джибути</li>
+                  <li class="filter-countries__item">Доминика</li>
+                  <li class="filter-countries__item">Доминикана</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Е</a></h4>
+                <ul class="filter-countries__list" id="Е">
+                  <li class="filter-countries__item">Египет</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">З</a></h4>
+                <ul class="filter-countries__list" id="З">
+                  <li class="filter-countries__item">Замбия</li>
+                  <li class="filter-countries__item">Зимбабве</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">И</a></h4>
+                <ul class="filter-countries__list" id="И">
+                  <li class="filter-countries__item">Израиль</li>
+                  <li class="filter-countries__item">Индия</li>
+                  <li class="filter-countries__item">Индонезия</li>
+                  <li class="filter-countries__item">Иордания</li>
+                  <li class="filter-countries__item">Ирак</li>
+                  <li class="filter-countries__item">Иран</li>
+                  <li class="filter-countries__item">Ирландия</li>
+                  <li class="filter-countries__item">Исландия</li>
+                  <li class="filter-countries__item">Испания</li>
+                  <li class="filter-countries__item">Италия</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">К</a></h4>
+                <ul class="filter-countries__list" id="К">
+                  <li class="filter-countries__item">Кабо-Верде</li>
+                  <li class="filter-countries__item">Казахстан</li>
+                  <li class="filter-countries__item">Камбоджа</li>
+                  <li class="filter-countries__item">Камерун</li>
+                  <li class="filter-countries__item">Канада</li>
+                  <li class="filter-countries__item">Катар</li>
+                  <li class="filter-countries__item">Кения</li>
+                  <li class="filter-countries__item">Кипр</li>
+                  <li class="filter-countries__item">Кирибати</li>
+                  <li class="filter-countries__item">Киргизия</li>
+                  <li class="filter-countries__item">Китай</li>
+                  <li class="filter-countries__item">Колумбия</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Л</a></h4>
+                <ul class="filter-countries__list" id="Л">
+                  <li class="filter-countries__item">Лаос</li>
+                  <li class="filter-countries__item">Латвия</li>
+                  <li class="filter-countries__item">Лесото</li>
+                  <li class="filter-countries__item">Либерия</li>
+                  <li class="filter-countries__item">Ливан</li>
+                  <li class="filter-countries__item">Ливия</li>
+                  <li class="filter-countries__item">Литва</li>
+                  <li class="filter-countries__item">Лихтенштейн</li>
+                  <li class="filter-countries__item">Люксембург</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">М</a></h4>
+                <ul class="filter-countries__list" id="М">
+                  <li class="filter-countries__item">Маврикий</li>
+                  <li class="filter-countries__item">Мавритания</li>
+                  <li class="filter-countries__item">Мадагаскар</li>
+                  <li class="filter-countries__item">Малави</li>
+                  <li class="filter-countries__item">Малайзия</li>
+                  <li class="filter-countries__item">Мали</li>
+                  <li class="filter-countries__item">Мальдивы</li>
+                  <li class="filter-countries__item">Мальта</li>
+                  <li class="filter-countries__item">Марокко</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Н</a></h4>
+                <ul class="filter-countries__list" id="Н">
+                  <li class="filter-countries__item">Намибия</li>
+                  <li class="filter-countries__item">Науру</li>
+                  <li class="filter-countries__item">Непал</li>
+                  <li class="filter-countries__item">Нигер</li>
+                  <li class="filter-countries__item">Нигерия</li>
+                  <li class="filter-countries__item">Нидерланды</li>
+                  <li class="filter-countries__item">Никарагуа</li>
+                  <li class="filter-countries__item">Новая Зеландия</li>
+                  <li class="filter-countries__item">Норвегия</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">О</a></h4>
+                <ul class="filter-countries__list" id="О">
+                  <li class="filter-countries__item">ОАЭ</li>
+                  <li class="filter-countries__item">Оман</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">П</a></h4>
+                <ul class="filter-countries__list" id="П">
+                  <li class="filter-countries__item">Пакистан</li>
+                  <li class="filter-countries__item">Палау</li>
+                  <li class="filter-countries__item">Панама</li>
+                  <li class="filter-countries__item">Папуа - Новая Гвинея</li>
+                  <li class="filter-countries__item">Парагвай</li>
+                  <li class="filter-countries__item">Перу</li>
+                  <li class="filter-countries__item">Польша</li>
+                  <li class="filter-countries__item">Португалия</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Р</a></h4>
+                <ul class="filter-countries__list" id="Р">
+                  <li class="filter-countries__item">Руанда</li>
+                  <li class="filter-countries__item">Румыния</li>
+                  <li class="filter-countries__item">Россия</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">С</a></h4>
+                <ul class="filter-countries__list" id="С">
+                  <li class="filter-countries__item">Сальвадор</li>
+                  <li class="filter-countries__item">Самоа</li>
+                  <li class="filter-countries__item">Сан-Марино</li>
+                  <li class="filter-countries__item">Саудовская Аравия</li>
+                  <li class="filter-countries__item">Сейшелы</li>
+                  <li class="filter-countries__item">Сенегал</li>
+                  <li class="filter-countries__item">Сербия</li>
+                  <li class="filter-countries__item">Сингапур</li>
+                  <li class="filter-countries__item">Сирия</li>
+                  <li class="filter-countries__item">Словакия</li>
+                  <li class="filter-countries__item">Словения</li>
+                  <li class="filter-countries__item">США</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Т</a></h4>
+                <ul class="filter-countries__list" id="Т">
+                  <li class="filter-countries__item">Таджикистан</li>
+                  <li class="filter-countries__item">Таиланд</li>
+                  <li class="filter-countries__item">Танзания</li>
+                  <li class="filter-countries__item">Того</li>
+                  <li class="filter-countries__item">Тонга</li>
+                  <li class="filter-countries__item">Тринидад и Тобаго</li>
+                  <li class="filter-countries__item">Тувалу</li>
+                  <li class="filter-countries__item">Тунис</li>
+                  <li class="filter-countries__item">Туркмения</li>
+                  <li class="filter-countries__item">Турция</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">У</a></h4>
+                <ul class="filter-countries__list" id="У">
+                  <li class="filter-countries__item">Уганда</li>
+                  <li class="filter-countries__item">Узбекистан</li>
+                  <li class="filter-countries__item">Украина</li>
+                  <li class="filter-countries__item">Уругвай</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Ф</a></h4>
+                <ul class="filter-countries__list" id="Ф">
+                  <li class="filter-countries__item">Фиджи</li>
+                  <li class="filter-countries__item">Филиппины</li>
+                  <li class="filter-countries__item">Финляндия</li>
+                  <li class="filter-countries__item">Франция</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Х</a></h4>
+                <ul class="filter-countries__list" id="Х">
+                  <li class="filter-countries__item">Хорватия</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Ч</a></h4>
+                <ul class="filter-countries__list" id="Ч">
+                  <li class="filter-countries__item">Чад</li>
+                  <li class="filter-countries__item">Черногория</li>
+                  <li class="filter-countries__item">Чехия</li>
+                  <li class="filter-countries__item">Чили</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Ш</a></h4>
+                <ul class="filter-countries__list" id="Ш">
+                  <li class="filter-countries__item">Швейцария</li>
+                  <li class="filter-countries__item">Швеция</li>
+                  <li class="filter-countries__item">Шри-Ланка</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Э</a></h4>
+                <ul class="filter-countries__list" id="Э">
+                  <li class="filter-countries__item">Эквадор</li>
+                  <li class="filter-countries__item">Эритрея</li>
+                  <li class="filter-countries__item">Эсватини</li>
+                  <li class="filter-countries__item">Эстония</li>
+                  <li class="filter-countries__item">Эфиопия</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Ю</a></h4>
+                <ul class="filter-countries__list" id="Ю">
+                  <li class="filter-countries__item">ЮАР</li>
+                  <li class="filter-countries__item">Южный Судан</li>
+                </ul>
+              </div>
+              <div class="filter-countries__wrapper">
+                <h4 class="filter-countries__first-letter"><a class="filter-countries__letter-link" href="#">Я</a></h4>
+                <ul class="filter-countries__list" id="Я">
+                  <li class="filter-countries__item">Ямайка</li>
+                  <li class="filter-countries__item">Япония</li>
+                </ul>
+              </div>
+            </div>
+            <div class="filter-countries__sorting-wrapper">
+              <ul class="filter-countries__sorting-list">
+                <li>Австралия</li>
+                <li>Австрия</li>
+                <li>Азербайджан</li>
+                <li>Албания</li>
+                <li>Алжир</li>
+                <li>Ангола</li>
+                <li>Андорра</li>
+                <li>Антигуа и Барбуда</li>
+                <li>Аргентина</li>
+                <li>Армения</li>
+                <li>Афганистан</li>
+              </ul>
+            </div>
+            <button class="filter-countries__button" type="button">
+              <svg width="25" height="22" aria-hidden="true">
+                <use xlink:href="img/sprite.svg#close"></use>
+              </svg><span>Свернуть</span>
+            </button>
+          </section>
+        </section>
+        <section class="catalog">
+          <div class="container">
+            <h2 class="visually-hidden">Каталог.</h2>
+            <div class="catalog__travelers-cards">
+              <ul class="travelers-cards travelers-cards--catalog">
+                <li class="travelers-card travelers-cards__card travelers-cards__card--catalog">
+                  <div class="travelers-card__user-about travelers-card__user-about--catalog">
+                    <div class="travelers-card__img-wrapper travelers-card__img-wrapper--catalog">
+                      <picture>
+                        <source type="image/webp" media="(max-width: 767px)" srcset="img/content/catalog/firsova-mobile@1x.webp, img/content/catalog/firsova-mobile@2x.webp 2x" width="70" height="70">
+                        <source type="image/webp" media="(max-width: 1023px)" srcset="img/content/catalog/firsova-tablet@1x.webp, img/content/catalog/firsova-tablet@2x.webp 2x" width="190" height="190">
+                        <source type="image/webp" srcset="img/content/catalog/firsova-desktop@1x.webp, img/content/catalog/firsova-desktop@2x.webp 2x" width="285" height="285">
+                        <source type="image/jpg" media="(max-width: 767px)" srcset="img/content/catalog/firsova-mobile@1x.jpg, img/content/catalog/firsova-mobile@2x.jpg 2x" width="70" height="70">
+                        <source type="image/jpg" media="(max-width: 1023px)" srcset="img/content/catalog/firsova-tablet@1x.jpg, img/content/catalog/firsova-tablet@2x.jpg 2x" width="190" height="190"><img src="img/content/catalog/firsova-desktop@1x.jpg" width="285" height="285" srcset="img/content/catalog/firsova-desktop@2x.jpg 2x" loading="lazy" alt="">
+                      </picture>
+                    </div>
+                    <div class="travelers-card__country-about">
+                      <h4 class="travelers-card__country-caption"><span>Хочет посетить:</span></h4>
+                      <ul class="travelers-card__flags-list travelers-card__flags-list--catalog">
+                        <li class="travelers-card__flag">
+                          <picture>
+                            <source type="image/webp" srcset="img/content/flags/sri-lanka@1x.webp, img/content/flags/sri-lanka@2x.webp 2x" width="35" height="24"><img src="img/content/flags/sri-lanka@1x.png" srcset="img/content/flags/sri-lanka@2x.png 2x" width="35" height="24" loading="lazy" alt="Флаг страны пребывания.">
+                          </picture><span class="travelers-card__country">Шри-Ланка</span>
+                        </li>
+                        <li class="travelers-card__flag">
+                          <picture>
+                            <source type="image/webp" srcset="img/content/flags/thailand@1x.webp, img/content/flags/thailand@2x.webp 2x" width="35" height="24"><img src="img/content/flags/thailand@1x.png" srcset="img/content/flags/thailand@2x.png 2x" width="35" height="24" loading="lazy" alt="Флаг страны пребывания.">
+                          </picture><span class="travelers-card__country">Таиланд</span>
+                        </li>
+                        <li class="travelers-card__flag">
+                          <picture>
+                            <source type="image/webp" srcset="img/content/flags/seychelles@1x.webp, img/content/flags/seychelles@2x.webp 2x" width="35" height="24"><img src="img/content/flags/seychelles@1x.png" srcset="img/content/flags/seychelles@2x.png 2x" width="35" height="24" loading="lazy" alt="Флаг страны пребывания.">
+                          </picture><span class="travelers-card__country">Сейшелы</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <h3 class="travelers-card__title travelers-card__title--catalog"><a class="travelers-card__title-link travelers-card__title-link--catalog" href="#">Таня Фирсова</a></h3>
+                    <ul class="travelers-card__hashtags-list travelers-card__hashtags-list--catalog">
+                      <li class="travelers-card__item"><a class="travelers-card__link">#ЗОЖ</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#ПП</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#Фитнес</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#пляж</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#авокадо</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#смузи</a></li>
+                    </ul>
+                    <div class="travelers-card__transports-about">
+                      <h4 class="travelers-card__transport-caption"><span>Транспорт:</span></h4>
+                      <ul class="travelers-card__transports travelers-card__transports--catalog">
+                        <li class="travelers-card__transport-item travelers-card__transport-item--active">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="22" height="22" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#plane"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">авиаперелет</span>
+                        </li>
+                        <li class="travelers-card__transport-item">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="18" height="20" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#bus"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">автотранспорт</span>
+                        </li>
+                        <li class="travelers-card__transport-item">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="25" height="25" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#bicycle"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">велосипед</span>
+                        </li>
+                        <li class="travelers-card__transport-item">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="22" height="24" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#run"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">пешком</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="travelers-card__level-wrapper travelers-card__level-wrapper--catalog">
+                      <h4 class="travelers-card__level-caption"><span>Левел:</span></h4>
+                      <div class="travelers-card__level-svg travelers-card__level-svg--1">
+                        <svg width="60" height="60" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#level-catalog"></use>
+                        </svg>
+                      </div><span class="travelers-card__level">99</span><span class="travelers-card__level-text">level</span>
+                    </div>
+                  </div>
+                </li>
+                <li class="travelers-card travelers-cards__card travelers-cards__card--catalog">
+                  <div class="travelers-card__user-about travelers-card__user-about--catalog">
+                    <div class="travelers-card__img-wrapper travelers-card__img-wrapper--catalog">
+                      <picture>
+                        <source type="image/webp" media="(max-width: 767px)" srcset="img/content/catalog/demin-mobile@1x.webp, img/content/catalog/demin-mobile@2x.webp 2x" width="70" height="70">
+                        <source type="image/webp" media="(max-width: 1023px)" srcset="img/content/catalog/demin-tablet@1x.webp, img/content/catalog/demin-tablet@2x.webp 2x" width="190" height="190">
+                        <source type="image/webp" srcset="img/content/catalog/demin-desktop@1x.webp, img/content/catalog/demin-desktop@2x.webp 2x" width="285" height="285">
+                        <source type="image/jpg" media="(max-width: 767px)" srcset="img/content/catalog/demin-mobile@1x.jpg, img/content/catalog/demin-mobile@2x.jpg 2x" width="70" height="70">
+                        <source type="image/jpg" media="(max-width: 1023px)" srcset="img/content/catalog/demin-tablet@1x.jpg, img/content/catalog/demin-tablet@2x.jpg 2x" width="190" height="190"><img src="img/content/catalog/demin-desktop@1x.jpg" width="285" height="285" srcset="img/content/catalog/demin-desktop@2x.jpg 2x" loading="lazy" alt="">
+                      </picture>
+                    </div>
+                    <div class="travelers-card__country-about">
+                      <h4 class="travelers-card__country-caption"><span>Хочет посетить:</span></h4>
+                      <ul class="travelers-card__flags-list travelers-card__flags-list--catalog">
+                        <li class="travelers-card__flag">
+                          <picture>
+                            <source type="image/webp" srcset="img/content/flags/belgium@1x.webp, img/content/flags/belgium@2x.webp 2x" width="35" height="24"><img src="img/content/flags/belgium@1x.png" srcset="img/content/flags/belgium@2x.png 2x" width="35" height="24" loading="lazy" alt="Флаг страны пребывания.">
+                          </picture><span class="travelers-card__country">Бельгия</span>
+                        </li>
+                        <li class="travelers-card__flag">
+                          <picture>
+                            <source type="image/webp" srcset="img/content/flags/czech@1x.webp, img/content/flags/czech@2x.webp 2x" width="35" height="24"><img src="img/content/flags/czech@1x.png" srcset="img/content/flags/czech@2x.png 2x" width="35" height="24" loading="lazy" alt="Флаг страны пребывания.">
+                          </picture><span class="travelers-card__country">Чехия</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <h3 class="travelers-card__title travelers-card__title--catalog"><a class="travelers-card__title-link travelers-card__title-link--catalog" href="#">Петя Демин</a></h3>
+                    <ul class="travelers-card__hashtags-list travelers-card__hashtags-list--catalog">
+                      <li class="travelers-card__item"><a class="travelers-card__link">#бургер</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#бар</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#футбол</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#концерт</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#крафт</a></li>
+                    </ul>
+                    <button class="travelers-card__button" type="button">Позвать!</button>
+                    <div class="travelers-card__buttons-box">
+                      <button class="travelers-card__like-btn" type="button"><span class="visually-hidden">Поставить лайк.</span>
+                        <svg width="20" height="20" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#icon-heart"></use>
+                        </svg>
+                      </button><span class="travelers-card__like-quantity">1500</span>
+                    </div>
+                    <div class="travelers-card__transports-about">
+                      <h4 class="travelers-card__transport-caption"><span>Транспорт:</span></h4>
+                      <ul class="travelers-card__transports travelers-card__transports--catalog">
+                        <li class="travelers-card__transport-item travelers-card__transport-item--active">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="22" height="22" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#plane"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">авиаперелет</span>
+                        </li>
+                        <li class="travelers-card__transport-item travelers-card__transport-item--active">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="18" height="20" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#bus"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">автотранспорт</span>
+                        </li>
+                        <li class="travelers-card__transport-item">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="25" height="25" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#bicycle"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">велосипед</span>
+                        </li>
+                        <li class="travelers-card__transport-item travelers-card__transport-item--active">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="22" height="24" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#run"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">пешком</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="travelers-card__level-wrapper travelers-card__level-wrapper--catalog">
+                      <h4 class="travelers-card__level-caption"><span>Левел:</span></h4>
+                      <div class="travelers-card__level-svg travelers-card__level-svg--2">
+                        <svg width="60" height="60" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#level-catalog"></use>
+                        </svg>
+                      </div><span class="travelers-card__level">80</span><span class="travelers-card__level-text">level</span>
+                    </div>
+                  </div>
+                </li>
+                <li class="travelers-card travelers-cards__card travelers-cards__card--catalog">
+                  <div class="travelers-card__user-about travelers-card__user-about--catalog">
+                    <div class="travelers-card__img-wrapper travelers-card__img-wrapper--catalog">
+                      <picture>
+                        <source type="image/webp" media="(max-width: 767px)" srcset="img/content/catalog/smolov-mobile@1x.webp, img/content/catalog/smolov-mobile@2x.webp 2x" width="70" height="70">
+                        <source type="image/webp" media="(max-width: 1023px)" srcset="img/content/catalog/smolov-tablet@1x.webp, img/content/catalog/smolov-tablet@2x.webp 2x" width="190" height="190">
+                        <source type="image/webp" srcset="img/content/catalog/smolov-desktop@1x.webp, img/content/catalog/smolov-desktop@2x.webp 2x" width="285" height="285">
+                        <source type="image/jpg" media="(max-width: 767px)" srcset="img/content/catalog/smolov-mobile@1x.jpg, img/content/catalog/smolov-mobile@2x.jpg 2x" width="70" height="70">
+                        <source type="image/jpg" media="(max-width: 1023px)" srcset="img/content/catalog/smolov-tablet@1x.jpg, img/content/catalog/smolov-tablet@2x.jpg 2x" width="190" height="190"><img src="img/content/catalog/smolov-desktop@1x.jpg" width="285" height="285" srcset="img/content/catalog/smolov-desktop@2x.jpg 2x" loading="lazy" alt="">
+                      </picture>
+                    </div>
+                    <div class="travelers-card__country-about">
+                      <h4 class="travelers-card__country-caption"><span>Хочет посетить:</span></h4>
+                      <ul class="travelers-card__flags-list travelers-card__flags-list--catalog">
+                        <li class="travelers-card__flag">
+                          <picture>
+                            <source type="image/webp" srcset="img/content/flags/usa@1x.webp, img/content/flags/usa@2x.webp 2x" width="35" height="24"><img src="img/content/flags/usa@1x.png" srcset="img/content/flags/usa@2x.png 2x" width="35" height="24" loading="lazy" alt="Флаг страны пребывания.">
+                          </picture><span class="travelers-card__country">США</span>
+                        </li>
+                        <li class="travelers-card__flag">
+                          <picture>
+                            <source type="image/webp" srcset="img/content/flags/australia@1x.webp, img/content/flags/australia@2x.webp 2x" width="35" height="24"><img src="img/content/flags/australia@1x.png" srcset="img/content/flags/australia@2x.png 2x" width="35" height="24" loading="lazy" alt="Флаг страны пребывания.">
+                          </picture><span class="travelers-card__country">Австралия</span>
+                        </li>
+                        <li class="travelers-card__flag">
+                          <picture>
+                            <source type="image/webp" srcset="img/content/flags/dominica@1x.webp, img/content/flags/dominica@2x.webp 2x" width="35" height="24"><img src="img/content/flags/dominica@1x.png" srcset="img/content/flags/dominica@2x.png 2x" width="35" height="24" loading="lazy" alt="Флаг страны пребывания.">
+                          </picture><span class="travelers-card__country">Доминика</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <h3 class="travelers-card__title travelers-card__title--catalog"><a class="travelers-card__title-link travelers-card__title-link--catalog" href="#">Марк Смолов</a></h3>
+                    <ul class="travelers-card__hashtags-list travelers-card__hashtags-list--catalog">
+                      <li class="travelers-card__item"><a class="travelers-card__link">#рэп</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#тату</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#хайпбист</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#кроссовки</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#суприм</a></li>
+                    </ul>
+                    <button class="travelers-card__button" type="button">Позвать!</button>
+                    <div class="travelers-card__buttons-box">
+                      <button class="travelers-card__like-btn" type="button"><span class="visually-hidden">Поставить лайк.</span>
+                        <svg width="20" height="20" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#icon-heart"></use>
+                        </svg>
+                      </button><span class="travelers-card__like-quantity">170</span>
+                    </div>
+                    <div class="travelers-card__transports-about">
+                      <h4 class="travelers-card__transport-caption"><span>Транспорт:</span></h4>
+                      <ul class="travelers-card__transports travelers-card__transports--catalog">
+                        <li class="travelers-card__transport-item travelers-card__transport-item--active">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="22" height="22" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#plane"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">авиаперелет</span>
+                        </li>
+                        <li class="travelers-card__transport-item">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="18" height="20" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#bus"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">автотранспорт</span>
+                        </li>
+                        <li class="travelers-card__transport-item travelers-card__transport-item--active">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="25" height="25" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#bicycle"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">велосипед</span>
+                        </li>
+                        <li class="travelers-card__transport-item">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="22" height="24" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#run"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">пешком</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="travelers-card__level-wrapper travelers-card__level-wrapper--catalog">
+                      <h4 class="travelers-card__level-caption"><span>Левел:</span></h4>
+                      <div class="travelers-card__level-svg travelers-card__level-svg--3">
+                        <svg width="60" height="60" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#level-catalog"></use>
+                        </svg>
+                      </div><span class="travelers-card__level">25</span><span class="travelers-card__level-text">level</span>
+                    </div>
+                  </div>
+                </li>
+                <li class="travelers-card travelers-cards__card travelers-cards__card--catalog">
+                  <div class="travelers-card__user-about travelers-card__user-about--catalog">
+                    <div class="travelers-card__img-wrapper travelers-card__img-wrapper--catalog">
+                      <picture>
+                        <source type="image/webp" media="(max-width: 767px)" srcset="img/content/catalog/rogovaya-mobile@1x.webp, img/content/catalog/rogovaya-mobile@2x.webp 2x" width="70" height="70">
+                        <source type="image/webp" media="(max-width: 1023px)" srcset="img/content/catalog/rogovaya-tablet@1x.webp, img/content/catalog/rogovaya-tablet@2x.webp 2x" width="190" height="190">
+                        <source type="image/webp" srcset="img/content/catalog/rogovaya-desktop@1x.webp, img/content/catalog/rogovaya-desktop@2x.webp 2x" width="285" height="285">
+                        <source type="image/jpg" media="(max-width: 767px)" srcset="img/content/catalog/rogovaya-mobile@1x.jpg, img/content/catalog/rogovaya-mobile@2x.jpg 2x" width="70" height="70">
+                        <source type="image/jpg" media="(max-width: 1023px)" srcset="img/content/catalog/rogovaya-tablet@1x.jpg, img/content/catalog/rogovaya-tablet@2x.jpg 2x" width="190" height="190"><img src="img/content/catalog/rogovaya-desktop@1x.jpg" width="285" height="285" srcset="img/content/catalog/rogovaya-desktop@2x.jpg 2x" loading="lazy" alt="">
+                      </picture>
+                    </div>
+                    <div class="travelers-card__country-about">
+                      <h4 class="travelers-card__country-caption"><span>Хочет посетить:</span></h4>
+                      <ul class="travelers-card__flags-list travelers-card__flags-list--catalog">
+                        <li class="travelers-card__flag">
+                          <picture>
+                            <source type="image/webp" srcset="img/content/flags/united-kingdom@1x.webp, img/content/flags/united-kingdom@2x.webp 2x" width="35" height="24"><img src="img/content/flags/united-kingdom@1x.png" srcset="img/content/flags/united-kingdom@2x.png 2x" width="35" height="24" loading="lazy" alt="Флаг страны пребывания.">
+                          </picture><span class="travelers-card__country">Великобритания</span>
+                        </li>
+                        <li class="travelers-card__flag">
+                          <picture>
+                            <source type="image/webp" srcset="img/content/flags/germany@1x.webp, img/content/flags/germany@2x.webp 2x" width="35" height="24"><img src="img/content/flags/germany@1x.png" srcset="img/content/flags/germany@2x.png 2x" width="35" height="24" loading="lazy" alt="Флаг страны пребывания.">
+                          </picture><span class="travelers-card__country">Германия</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <h3 class="travelers-card__title travelers-card__title--catalog is-active"><a class="travelers-card__title-link travelers-card__title-link--catalog" href="#">Лариса Роговая</a></h3>
+                    <ul class="travelers-card__hashtags-list travelers-card__hashtags-list--catalog">
+                      <li class="travelers-card__item"><a class="travelers-card__link">#образование</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#карьера</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#учеба</a></li>
+                      <li class="travelers-card__item"><a class="travelers-card__link">#линкедин</a></li>
+                    </ul>
+                    <button class="travelers-card__button" type="button">Позвать!</button>
+                    <div class="travelers-card__buttons-box">
+                      <button class="travelers-card__like-btn" type="button"><span class="visually-hidden">Поставить лайк.</span>
+                        <svg width="20" height="20" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#icon-heart"></use>
+                        </svg>
+                      </button><span class="travelers-card__like-quantity">23</span>
+                    </div>
+                    <div class="travelers-card__transports-about">
+                      <h4 class="travelers-card__transport-caption"><span>Транспорт:</span></h4>
+                      <ul class="travelers-card__transports travelers-card__transports--catalog">
+                        <li class="travelers-card__transport-item travelers-card__transport-item--active">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="22" height="22" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#plane"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">авиаперелет</span>
+                        </li>
+                        <li class="travelers-card__transport-item travelers-card__transport-item--active">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="18" height="20" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#bus"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">автотранспорт</span>
+                        </li>
+                        <li class="travelers-card__transport-item">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="25" height="25" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#bicycle"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">велосипед</span>
+                        </li>
+                        <li class="travelers-card__transport-item">
+                          <div class="travelers-card__icon-wrapper">
+                            <svg width="22" height="24" aria-hidden="true">
+                              <use xlink:href="img/sprite.svg#run"></use>
+                            </svg>
+                          </div><span class="travelers-card__tooltip">пешком</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="travelers-card__level-wrapper travelers-card__level-wrapper--catalog">
+                      <h4 class="travelers-card__level-caption"><span>Левел:</span></h4>
+                      <div class="travelers-card__level-svg travelers-card__level-svg--4">
+                        <svg width="60" height="60" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#level-catalog"></use>
+                        </svg>
+                      </div><span class="travelers-card__level">50</span><span class="travelers-card__level-text">level</span>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+              <button class="catalog__button" type="button">Показать еще</button>
+              <div class="catalog__pagination pagination">
+                <ul class="pagination-list">
+                  <li class="pagination-list__item is-active"><a class="pagination-list__link" href="#">1</a></li>
+                  <li class="pagination-list__item"><a class="pagination-list__link" href="#">2</a></li>
+                  <li class="pagination-list__item"><a class="pagination-list__link" href="#">3</a></li>
+                  <li class="pagination-list__item"><a class="pagination-list__link" href="#">4</a></li>
+                </ul>
+                <div class="pagination__button-box">
+                  <button class="pagination__button pagination__button-prev" type="button"><span class="visually-hidden">Пролистать назад.</span>
+                    <svg width="21" height="24" aria-hidden="true">
+                      <use xlink:href="img/sprite.svg#selection-arrow"></use>
+                    </svg>
+                  </button>
+                  <button class="pagination__button pagination__button-next" type="button"><span class="visually-hidden">Пролистать вперед.</span>
+                    <svg width="21" height="24" aria-hidden="true">
+                      <use xlink:href="img/sprite.svg#selection-arrow"></use>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <section class="catalog__selection selection">
+              <h3 class="selection__heading">Подберите идеального попутчика</h3>
+              <ul class="selection__list">
+                <li class="selection__item">
+                  <button class="selection__link" type="button"><span class="selection__link-text">Хобби<span class="selection__link-dots">:</span></span>
+                    <svg width="10" height="5" aria-hidden="true">
+                      <use xlink:href="img/sprite.svg#selection-arrow"></use>
+                    </svg>
+                  </button>
+                  <ul class="selection__sublist selection-sublist selection-sublist--hobby">
+                    <li class="selection-sublist__item">
+                      <label class="selection-sublist__link">
+                        <input class="visually-hidden" type="checkbox" id="gym" name="gym" checked>
+                        <svg width="11" height="12" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#checkbox"></use>
+                        </svg><span>Спортзал</span>
+                      </label>
+                    </li>
+                    <li class="selection-sublist__item">
+                      <label class="selection-sublist__link">
+                        <input class="visually-hidden" type="checkbox" id="hookah" name="hookah">
+                        <svg width="11" height="12" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#checkbox"></use>
+                        </svg><span>Кальян</span>
+                      </label>
+                    </li>
+                    <li class="selection-sublist__item">
+                      <label class="selection-sublist__link">
+                        <input class="visually-hidden" type="checkbox" id="sofa" name="sofa">
+                        <svg width="11" height="12" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#checkbox"></use>
+                        </svg><span>Диван</span>
+                      </label>
+                    </li>
+                  </ul>
+                </li>
+                <li class="selection__item selection__item--open">
+                  <button class="selection__link" type="button"><span class="selection__link-text">Музыка<span class="selection__link-dots">:</span></span>
+                    <svg width="10" height="5" aria-hidden="true">
+                      <use xlink:href="img/sprite.svg#selection-arrow"></use>
+                    </svg>
+                  </button>
+                  <ul class="selection__sublist selection-sublist selection-sublist--music">
+                    <li class="selection-sublist__item">
+                      <label class="selection-sublist__link">
+                        <input class="visually-hidden" type="checkbox" id="heavy-rock" name="heavy-rock" checked>
+                        <svg width="11" height="12" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#checkbox"></use>
+                        </svg><span>Тяжелый рок</span>
+                      </label>
+                    </li>
+                    <li class="selection-sublist__item">
+                      <label class="selection-sublist__link">
+                        <input class="visually-hidden" type="checkbox" id="russian-rap" name="russian-rap">
+                        <svg width="11" height="12" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#checkbox"></use>
+                        </svg><span>Русский рэп</span>
+                      </label>
+                    </li>
+                    <li class="selection-sublist__item">
+                      <label class="selection-sublist__link">
+                        <input class="visually-hidden" type="checkbox" id="eurodance" name="eurodance">
+                        <svg width="11" height="12" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#checkbox"></use>
+                        </svg><span>Евроденс</span>
+                      </label>
+                    </li>
+                  </ul>
+                </li>
+                <li class="selection__item">
+                  <button class="selection__link" type="button"><span class="selection__link-text">Еда<span class="selection__link-dots">:</span></span>
+                    <svg width="10" height="5" aria-hidden="true">
+                      <use xlink:href="img/sprite.svg#selection-arrow"></use>
+                    </svg>
+                  </button>
+                  <ul class="selection__sublist selection-sublist selection-sublist--food">
+                    <li class="selection-sublist__item">
+                      <label class="selection-sublist__link">
+                        <input class="visually-hidden" type="checkbox" id="meal" name="meal" checked>
+                        <svg width="11" height="12" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#checkbox"></use>
+                        </svg><span>Мясоед</span>
+                      </label>
+                    </li>
+                    <li class="selection-sublist__item">
+                      <label class="selection-sublist__link">
+                        <input class="visually-hidden" type="checkbox" id="proper-nutrition" name="proper-nutrition">
+                        <svg width="11" height="12" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#checkbox"></use>
+                        </svg><span>Сидит на ПП</span>
+                      </label>
+                    </li>
+                    <li class="selection-sublist__item">
+                      <label class="selection-sublist__link">
+                        <input class="visually-hidden" type="checkbox" id="vegan" name="vegan">
+                        <svg width="11" height="12" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#checkbox"></use>
+                        </svg><span>Веган-сыроед</span>
+                      </label>
+                    </li>
+                  </ul>
+                </li>
+                <li class="selection__item selection__item--transport selection__item--open">
+                  <button class="selection__link" type="button"><span class="selection__link-text">Транспорт<span class="selection__link-dots">:</span></span>
+                    <svg width="10" height="5" aria-hidden="true">
+                      <use xlink:href="img/sprite.svg#selection-arrow"></use>
+                    </svg>
+                  </button>
+                  <ul class="selection__sublist selection__sublist-transport selection-sublist selection-sublist--transport">
+                    <li class="selection-sublist__item">
+                      <button class="selection-sublist__transport selection-sublist__transport--active" type="button">
+                        <svg width="23" height="23" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#plane"></use>
+                        </svg><span class="visually-hidden">авиаперелет</span>
+                      </button>
+                    </li>
+                    <li class="selection-sublist__item">
+                      <button class="selection-sublist__transport selection-sublist__transport--active" type="button">
+                        <svg width="23" height="23" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#bus"></use>
+                        </svg><span class="visually-hidden">автотранспорт</span>
+                      </button>
+                    </li>
+                    <li class="selection-sublist__item">
+                      <button class="selection-sublist__transport" type="button">
+                        <svg width="23" height="23" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#bicycle"></use>
+                        </svg><span class="visually-hidden">велосипед</span>
+                      </button>
+                    </li>
+                    <li class="selection-sublist__item">
+                      <button class="selection-sublist__transport selection-sublist__transport--active" type="button">
+                        <svg width="23" height="23" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#run"></use>
+                        </svg><span class="visually-hidden">пешком</span>
+                      </button>
+                    </li>
+                  </ul>
+                </li>
+                <li class="selection__item selection__item--level selection__item--open">
+                  <button class="selection__link" type="button"><span class="selection__link-text">Левел<span class="selection__link-dots">:</span></span>
+                    <svg width="10" height="5" aria-hidden="true">
+                      <use xlink:href="img/sprite.svg#selection-arrow"></use>
+                    </svg>
+                  </button>
+                  <div class="selection__range range">
+                    <div class="range__inputs">
+                      <label class="range__input-label">
+                        <input class="range__input range__input--min" type="number" value="" id="range-min" name="range-min">
+                      </label>
+                      <label class="range__input-label">
+                        <input class="range__input range__input--max" type="number" value="" id="range-max" name="range-max">
+                      </label>
+                    </div>
+                    <div class="range__slider range-slider"></div>
+                  </div>
+                </li>
+              </ul>
+              <button class="selection__button" type="button">Показать</button>
+            </section>
+          </div>
+        </section>
+      </main>
+      <footer class="wrapper__footer footer">
+        <div class="container"><a class="footer__logo" href="index.html" aria-label="Переход на главную">
+            <picture>
+              <source type="image/svg+xml" media="(max-width: 767px)" srcset="img/svg/logo-dark.svg" width="96" height="15">
+              <source type="image/svg+xml" media="(max-width: 1023px)" srcset="img/svg/logo-tablet-dark.svg" width="166" height="42"><img src="img/svg/logo-desktop-dark.svg" width="200" height="50" loading="lazy" alt="Логотип компании Погнали.">
+            </picture></a>
+          <ul class="footer__socials socials">
+            <li class="socials__item socials__footer-item"><a class="socials__link socials__footer-link" href="#">
+                <svg width="32" height="32" aria-hidden="true">
+                  <use xlink:href="img/sprite.svg#telegram"></use>
+                </svg></a></li>
+            <li class="socials__item socials__footer-item"><a class="socials__link socials__footer-link" href="#">
+                <svg width="32" height="32" aria-hidden="true">
+                  <use xlink:href="img/sprite.svg#vkontakte"></use>
+                </svg></a></li>
+            <li class="socials__item socials__footer-item"><a class="socials__link socials__footer-link" href="#">
+                <svg width="32" height="32" aria-hidden="true">
+                  <use xlink:href="img/sprite.svg#youtube"></use>
+                </svg></a></li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+    <template id="template-filter">
+      <li class="filter-countries__item">Австралия</li>
+    </template>
+    <script src="js/vendor.min.js"></script>
+    <script src="js/main.min.js"></script>
+  </body>
+</html>
